@@ -1,0 +1,111 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: url(../img/plano-fundo.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /*faz o plano de fundo continuar conforme a página crescer*/
+    height: 100vh;
+    width: 100vh;
+}
+
+.site{
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.logo h1{
+    position:relative;
+    margin-bottom:700px;
+    margin-right:20px;
+    padding:25px;
+    color:rgb(0, 0, 0);
+    height:10px;
+}
+
+nav{
+    position:fixed; /* Fixa no top */
+    top: 40px;
+    right:10px;
+    width:100%;
+}
+
+/* Layout do menu */
+.menu{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:50px; /* Isso da um espaço entre a logo e o menu */
+}
+
+/*Layout das palavras do menu*/
+.menu ul{
+    display:flex;
+    list-style:none;
+    margin:0;
+    padding:0;
+    gap:30px;
+}
+
+/* Decoração do menu */
+.menu ul li a {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  font-size: 20px;
+  cursor:pointer;
+}
+/* Animação no menu com hover para mudar de cor quando passar o mouse */
+.menu a:hover{
+    color:rgb(255, 245, 245)
+
+}
+
+/* Posição do botoes */
+.botoes{
+    position:fixed;
+    top:20px;
+    right:20px;
+    display:flex;
+    gap:15px;
+    z-index:1000;
+    text-decoration:none;
+}
+
+/* Layout dos botoes */
+
+.botoes a{
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+    color:white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight:bold;
+    text-decoration:none;
+    transition: 0.3s;
+}
+
+/* Animação dos botoes após passar o mouse */
+.botoes a:hover{
+    background: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+.assunto h2{
+    color:rgb(0, 0, 0);
+}
+
+.assunto p{
+    color:white;
+}
